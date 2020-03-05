@@ -1,1 +1,3 @@
-Welcome to the ShowProfile wiki!
+# About the functions
+
+[[Show-Profile]]
