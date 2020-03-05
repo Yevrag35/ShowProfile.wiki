@@ -15,6 +15,7 @@ Open the current user's PowerShell profile in one or more of the specified edito
 
 The default editors packed with this module are:
 (Sorted by default priority)
+
 1. VSCode
 2. Notepad++
 3. ISE
@@ -56,34 +57,39 @@ Pipeline Input: False
 Dynamic: true
 ```
 
-### \<CommonParameters\>
+### &lt;CommonParameters&gt;
 This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see about_CommonParameters (http://go.microsoft.com/fwlink/?LinkID=113216).
 
 ## INPUTS
 
-### <None\>
+### &lt;None&gt;
 
 
 ## OUTPUTS
 
-### <None\>
+### &lt;None&gt;
 
 
 ## NOTES
 
 ### Override Priorities
-Custom Editors can be added to be used with this command by creating the applicable PowerShell class in the "<folder\>" directory in the current user's UserProfile.
+Custom Editors can be added to be used with this command by creating the applicable PowerShell class in the <code>"Documents\\&lt;PowerShell&gt;\ShowProfile-Editors"</code> directory in the current user's UserProfile where '__PowerShell__' is the folder depending on which version of PowerShell is currently running.
+
+* Folder name for PowerShell 5 & 5.1 - "Documents\WindowsPowerShell\ShowProfile-Editors"
+* Folder name for PowerShell Core (6, 7+)   - "Documents\PowerShell\ShowProfile-Editors"
+
+  * _A 'symlink' can be created to keep both folders consistent._
 
 A few prerequisites for the custom editor classes are as follows:
 
-1. It must inherit from "BaseEditor".
+1. It must inherit from <code>BaseEditor</code>.
 2. It must implement a parameter-less constructor that calls the base constructor.
 3. It must implement 2 public properties:
-    1. [string $Name
-    2. [int] $Priority
+    1. __[string $Name__
+    2. __[int] $Priority__
 
 4. It must implement 1 hidden property:
-    1. hidden [string] $Path
+    1. __hidden [string] $Path__
 
 ### Override Priorities
 Default editor priorities can be overridden by including specific variables in the PowerShell profile.
