@@ -72,7 +72,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## NOTES
 
-### Override Priorities
+### Custom Editors
 Custom Editors can be added to be used with this command by creating the applicable PowerShell class in the <code>"Documents\\&lt;PowerShell&gt;\ShowProfile-Editors"</code> directory in the current user's UserProfile where '__PowerShell__' is the folder depending on which version of PowerShell is currently running.
 
 * Folder name for PowerShell 5 & 5.1 - "Documents\WindowsPowerShell\ShowProfile-Editors"
