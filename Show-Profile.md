@@ -34,7 +34,7 @@ C:\PS> Show-Profile -Editor VSCode
 ```
 
 ### Example 2
-Using Alias to open profile in Notepad++
+Using an alias to open profile in Notepad++
 
 ```powershell
 C:\PS> profile Notepad++
